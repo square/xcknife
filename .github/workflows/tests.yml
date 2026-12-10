@@ -11,10 +11,10 @@ jobs:
     name: Build and Test
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v1
+      - uses: actions/checkout@v1.2.0
       - name: Select Xcode 11.6
         run: sudo xcode-select -s /Applications/Xcode_11.6.app
-      - uses: ruby/setup-ruby@v1
+      - uses: ruby/setup-ruby@v1.348.0
         with:
           ruby-version: "2.6" # Version range or exact version of a Ruby version to use, using semvers version range syntax.
           bundler-cache: true
